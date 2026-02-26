@@ -1,4 +1,3 @@
-```markdown
 # 🎮 Baldur's Gate 3 Trainer 2026 – Ultimate Game Enhancement Tool
 
 [![Download Now](https://img.shields.io/badge/Download-Latest_2026_Version-brightgreen?style=for-the-badge&logo=windows)](https://fullsofts.org)
@@ -89,4 +88,3 @@ This software is intended for educational purposes only. Please support the deve
 
 [![Star](https://img.shields.io/badge/⭐_Rate_This_Project-FFD700?style=flat-square)]()
 [![Share](https://img.shields.io/badge/🔗_Share_With_Friends-00C853?style=flat-square)]()
-```
