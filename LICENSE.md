@@ -16,7 +16,7 @@ Unlock the full potential of Baldur's Gate 3 with the most advanced 2026 edition
 
 No complicated setup, no system modifications – just instant enhancement.
 
-## ⚡ **Key Features**
+## ⚡ **Key Features**:
 
 ### 🛡️ **Character Enhancement**
 - Infinite health and spell points
